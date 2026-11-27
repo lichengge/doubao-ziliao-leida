@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lichengge.github.io/doubao-ziliao-leida/sitemap.xml
